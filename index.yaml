@@ -50786,6 +50786,22 @@ entries:
     version: 1.0.0
   testkube-usage-export:
   - apiVersion: v2
+    appVersion: 2.17.0-rc.3
+    created: "2026-12-11T15:31:53.789961745Z"
+    description: Standalone Helm chart to export Testkube Enterprise plan usage for
+      offline billing
+    digest: ef44d6be71dda6ce47e19b247693d33d293ee5bcda3923b726e93ed4e8b3088e
+    icon: https://assets.website-files.com/61e00b3936e571a4ea7a5a4c/623b2bb9387ad04955b1f82c_testkube.svg
+    keywords:
+    - testkube
+    - enterprise
+    - usage-export
+    name: testkube-usage-export
+    type: application
+    urls:
+    - oci://us-east1-docker.pkg.dev/testkube-cloud-372110/testkube/testkube-usage-export:1.5.0-rc.3
+    version: 1.5.0-rc.3
+  - apiVersion: v2
     appVersion: 2.17.0-rc.2
     created: "2026-12-07T21:44:54.079246813Z"
     description: Standalone Helm chart to export Testkube Enterprise plan usage for
@@ -52412,4 +52428,4 @@ entries:
     urls:
     - https://github.com/kubeshop/testkube-cloud-charts/releases/download/testkube-worker-service-1.29.0/testkube-worker-service-1.29.0.tgz
     version: 1.29.0
-generated: "2026-12-07T21:44:58.408363524Z"
+generated: "2026-12-11T15:31:53.788721958Z"
